@@ -42,10 +42,9 @@ export default function CursorGlow() {
       style={{
         width: '600px',
         height: '600px',
-        background: 'radial-gradient(circle, rgba(63, 111, 82, 0.12) 0%, rgba(127, 175, 141, 0.08) 30%, transparent 65%)',
+        background: 'radial-gradient(circle, rgba(63, 111, 82, 0.15) 0%, rgba(127, 175, 141, 0.08) 35%, transparent 70%)',
         borderRadius: '50%',
         zIndex: 50,
-        mixBlendMode: 'multiply',
         top: 0,
         left: 0,
         transform: 'translate3d(-1000px, -1000px, 0)',

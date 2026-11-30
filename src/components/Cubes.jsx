@@ -216,19 +216,24 @@ const Cubes = ({
       x: Math.random() * numCols,
       y: Math.random() * numRows
     };
-    const speed = 0.02;
-    const loop = () => {
+    let lastTime = 0;
+    const interval = 40; // ~25fps throttle for ambient idle loop prevents GSAP GC churn
+    const speed = 0.04;
+    const loop = (currentTime) => {
       if (isVisible && !userActiveRef.current) {
-        const pos = simPosRef.current;
-        const tgt = simTargetRef.current;
-        pos.x += (tgt.x - pos.x) * speed;
-        pos.y += (tgt.y - pos.y) * speed;
-        tiltAt(pos.y, pos.x);
-        if (Math.hypot(pos.x - tgt.x, pos.y - tgt.y) < 0.1) {
-          simTargetRef.current = {
-            x: Math.random() * numCols,
-            y: Math.random() * numRows
-          };
+        if (!lastTime || currentTime - lastTime >= interval) {
+          lastTime = currentTime;
+          const pos = simPosRef.current;
+          const tgt = simTargetRef.current;
+          pos.x += (tgt.x - pos.x) * speed;
+          pos.y += (tgt.y - pos.y) * speed;
+          tiltAt(pos.y, pos.x);
+          if (Math.hypot(pos.x - tgt.x, pos.y - tgt.y) < 0.1) {
+            simTargetRef.current = {
+              x: Math.random() * numCols,
+              y: Math.random() * numRows
+            };
+          }
         }
       }
       simRAFRef.current = requestAnimationFrame(loop);

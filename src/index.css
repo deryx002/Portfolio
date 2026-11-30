@@ -76,38 +76,34 @@
       #e0ede3,
       #E7E7E5
     );
-    background-size: 400% 400%;
-    animation: heroGradientMove 12s ease infinite;
+    background-size: 200% 200%;
+    will-change: transform;
+    transform: translateZ(0);
+    animation: heroGradientMove 16s ease-in-out infinite alternate;
   }
 
   @keyframes heroGradientMove {
     0% {
-      background-position: 0% 50%;
-    }
-    25% {
-      background-position: 100% 25%;
-    }
-    50% {
-      background-position: 100% 50%;
-    }
-    75% {
-      background-position: 0% 75%;
+      transform: scale(1) translate3d(0, 0, 0);
     }
     100% {
-      background-position: 0% 50%;
+      transform: scale(1.06) translate3d(-1.5%, -1.5%, 0);
     }
   }
 
   /* 3D Animation Utilities */
   .preserve-3d {
+    -webkit-transform-style: preserve-3d;
     transform-style: preserve-3d;
   }
   
   .perspective-1000 {
+    -webkit-perspective: 1000px;
     perspective: 1000px;
   }
 
   .backface-hidden {
+    -webkit-backface-visibility: hidden;
     backface-visibility: hidden;
   }
 }
