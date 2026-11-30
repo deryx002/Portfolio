@@ -24,7 +24,7 @@ Personal portfolio website showcasing software projects, technical skills, inter
   - *Bus Tracking System* (React, Node.js, REST APIs, Map SDK)
   - *AI Sales Analytics Agent* (Python, Machine Learning, NLP, Data Analytics, React)
   - *GST Billing System for Garments* (Python, SQL, Full Stack ERP)
-- **Work Experience:** Industry internship history, roles, responsibilities, and key takeaways (Data Science Intern at LitzTec).
+- **Work Experience:** Industry internship history, roles, responsibilities, and key takeaways (Artificial Intelligence Intern at Infosys Springboard & Data Science Intern at LitzTec).
 - **Achievements & Certifications:** Delivered milestones, academic metrics, and credentials from AWS, NPTEL, and Scaler.
 - **Education:** B.E. in Computer Science & Engineering curriculum highlights and coursework.
 - **Contact:** Interactive contact form integrated with EmailJS, direct contact channels (Email, Phone, Location), and social links (GitHub, LinkedIn).

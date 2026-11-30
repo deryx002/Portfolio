@@ -115,6 +115,19 @@ export const projects = [
 
 export const experiences = [
   {
+    year: "2026",
+    role: "Artificial Intelligence Intern",
+    company: "Infosys Springboard (Virtual)",
+    period: "Oct 2026 – Present (Expected Nov 2026) • 2 Months",
+    type: "Internship",
+    description: [
+      "Developed a Retrieval-Augmented Generation (RAG) system with multi-agent collaboration for extracting project-relevant documents and answering domain queries.",
+      "Project: AI Project Risk Advisor — engineered intelligent multi-agent workflows to analyze project documentation, identify potential risk factors, and provide automated recommendations.",
+      "Implemented context-aware document chunking, vector embeddings, and autonomous agent coordination to enhance document retrieval precision."
+    ],
+    skills: ["Artificial Intelligence", "RAG", "Multi-Agent Systems", "Python", "LLMs", "Vector Search"]
+  },
+  {
     year: "2025",
     role: "Data Science Intern",
     company: "LitzTec",
